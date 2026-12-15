@@ -6,6 +6,7 @@ minimumReleaseAgeStrict: true
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - '@kikiutils/eslint-config' # TODO: remove it
+  - '@kikiutils/tsconfigs' # TODO: remove it
 
 resolutionMode: highest
 trustLockfile: false
@@ -18,6 +19,9 @@ shellEmulator: true
 sideEffectsCache: true
 strictDepBuilds: true
 updateNotifier: false
+
+skills:
+  dirs: []
 
 overrides:
   typescript: ^6.0.3

@@ -1,52 +1,44 @@
-# @kikiutils/stylelint-config
+# {{package}}
 
 [![npm version][npm-version-src]][npm-version-href]
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
+[![Node.js][node-src]][node-href]
 [![codecov][codecov-src]][codecov-href]
 [![License][license-src]][license-href]
 
-Description
+{{One sentence: what the package provides and its main differentiator, plus any package-wide limit (e.g. "ESM only", "Node.js only").}}
 
 - [✨ Release Notes](./CHANGELOG.md)
 
-## Features
-
-## Requirements
-
-- **Node.js** `>=22.12.0`
-
 ## Installation
 
-Using [pnpm](https://pnpm.io):
-
 ```bash
-pnpm add -D @kikiutils/stylelint-config
+pnpm add {{package}}
 ```
 
-You can also use `yarn`, `npm`, or `bun`.
+<!-- Drop this section if the package has no optional peer dependencies. -->
+## Optional Peer Dependencies
 
-## Usage
-
-## Migration to Stylelint 18
-
-- Use Stylelint 18. Stylelint 17 is no longer supported.
-- Remove `ignoreDeprecatedApply` from `createConfig` options. Stylelint 18 no longer
-  treats `@apply` as deprecated; other deprecated at-rules are still checked by the
-  inherited configuration.
+| Package | Enables |
+| --- | --- |
+| `{{peer}}` | {{One line: what it adds}} |
 
 ## License
 
 [MIT License](./LICENSE)
 
 <!-- Badges -->
-[npm-version-href]: https://npmjs.com/package/@kikiutils/stylelint-config
-[npm-version-src]: https://img.shields.io/npm/v/@kikiutils/stylelint-config/latest.svg?colorA=18181b&colorB=28cf8d&style=flat
+[npm-version-href]: https://npmjs.com/package/{{package}}
+[npm-version-src]: https://img.shields.io/npm/v/{{package}}/latest.svg?colorA=18181b&colorB=28cf8d&style=flat
 
-[npm-downloads-href]: https://npmjs.com/package/@kikiutils/stylelint-config
-[npm-downloads-src]: https://img.shields.io/npm/dm/@kikiutils/stylelint-config.svg?colorA=18181b&colorB=28cf8d&style=flat
+[npm-downloads-href]: https://npmjs.com/package/{{package}}
+[npm-downloads-src]: https://img.shields.io/npm/dm/{{package}}.svg?colorA=18181b&colorB=28cf8d&style=flat
 
-[codecov-href]: https://codecov.io/gh/kikiutils/stylelint-config
-[codecov-src]: https://codecov.io/gh/kikiutils/stylelint-config/graph/badge.svg?token=
+[node-href]: ./package.json
+[node-src]: https://img.shields.io/node/v/{{package}}?colorA=18181b&colorB=28cf8d&style=flat
 
-[license-href]: https://github.com/kikiutils/stylelint-config/blob/main/LICENSE
-[license-src]: https://img.shields.io/github/license/kikiutils/stylelint-config?colorA=18181b&colorB=28cf8d&style=flat
+[codecov-href]: https://codecov.io/gh/{{owner}}/{{repo}}
+[codecov-src]: https://codecov.io/gh/{{owner}}/{{repo}}/graph/badge.svg
+
+[license-href]: https://github.com/{{owner}}/{{repo}}/blob/main/LICENSE
+[license-src]: https://img.shields.io/github/license/{{owner}}/{{repo}}?colorA=18181b&colorB=28cf8d&style=flat
