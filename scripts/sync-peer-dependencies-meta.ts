@@ -8,7 +8,7 @@ import {
 import { objectKeys } from 'ts-extras';
 import type { PackageJson } from 'type-fest';
 
-const requiredPeerDependencies: string[] = [];
+const requiredPeerDependencies: string[] = ['stylelint'];
 
 const packageJson = JSON.parse(await readFile('./package.json', 'utf-8')) as PackageJson;
 const peerDependenciesMeta: Record<string, { optional: boolean }> = {};
