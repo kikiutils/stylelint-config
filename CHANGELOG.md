@@ -1,5 +1,84 @@
 # Changelog
 
+## v1.0.0
+
+[compare changes](https://github.com/kikiutils/stylelint-config/compare/v0.7.0...v1.0.0)
+
+### 🚀 Enhancements
+
+- ⚠️  Make configOverrideMode optional and append extends/plugins when merging ([48c8513](https://github.com/kikiutils/stylelint-config/commit/48c8513))
+
+### 🩹 Fixes
+
+- Type parsed JSON and exports callback without any in scripts ([eb7fc35](https://github.com/kikiutils/stylelint-config/commit/eb7fc35))
+- **generate-package-exports:** Verify exports when TMPDIR is a symlink ([b796967](https://github.com/kikiutils/stylelint-config/commit/b796967))
+- **upgrade-dependencies:** Match the -c flag with " $* " ([99deb48](https://github.com/kikiutils/stylelint-config/commit/99deb48))
+- Keep the `@else` exemption that clean-order's at-rule spacing rule drops ([c051c10](https://github.com/kikiutils/stylelint-config/commit/c051c10))
+- **deps:** Declare postcss-html and stylelint-order, which the bundled configs need but don't install ([cddd9f4](https://github.com/kikiutils/stylelint-config/commit/cddd9f4))
+- Ignore current Tailwind CSS v3/v4 at-rules and drop the nonexistent `@utilities` ([3e1efd4](https://github.com/kikiutils/stylelint-config/commit/3e1efd4))
+- **scripts:** Keep stylelint a required peer when syncing peerDependenciesMeta ([d1d12a3](https://github.com/kikiutils/stylelint-config/commit/d1d12a3))
+
+### 💅 Refactors
+
+- Tidy up `scripts/generate-package-exports.ts` ([81691a0](https://github.com/kikiutils/stylelint-config/commit/81691a0))
+- Simplify package export subpath handling ([3da4956](https://github.com/kikiutils/stylelint-config/commit/3da4956))
+
+### 📖 Documentation
+
+- Update README ([f926201](https://github.com/kikiutils/stylelint-config/commit/f926201))
+- Update README ([74ca8af](https://github.com/kikiutils/stylelint-config/commit/74ca8af))
+- Restructure README template ([225cd69](https://github.com/kikiutils/stylelint-config/commit/225cd69))
+- Drop codecov token from README badge template ([09df1e6](https://github.com/kikiutils/stylelint-config/commit/09df1e6))
+- **readme:** Fill in the package description, usage and badges ([699c7bf](https://github.com/kikiutils/stylelint-config/commit/699c7bf))
+- **readme:** Trim to install and a minimal usage example ([b9491c0](https://github.com/kikiutils/stylelint-config/commit/b9491c0))
+
+### 📦 Build
+
+- Require Node.js 24.15.0 and target ES2025 ([5563821](https://github.com/kikiutils/stylelint-config/commit/5563821))
+- **deps-dev:** Add type-fest as explicit devDependency ([42c4666](https://github.com/kikiutils/stylelint-config/commit/42c4666))
+- **tsdown:** Use a glob entry so every src file becomes a subpath export ([49bedc5](https://github.com/kikiutils/stylelint-config/commit/49bedc5))
+
+### 🏡 Chore
+
+- Enable eslint cache and concurrency in lint scripts ([4398cae](https://github.com/kikiutils/stylelint-config/commit/4398cae))
+- Upgrade deps ([2630587](https://github.com/kikiutils/stylelint-config/commit/2630587))
+- Require a clean working tree for release ([3a64221](https://github.com/kikiutils/stylelint-config/commit/3a64221))
+- Upgrade deps ([8a18e07](https://github.com/kikiutils/stylelint-config/commit/8a18e07))
+- Exclude `@kikiutils/tsconfigs` from the minimum release age ([1c89d62](https://github.com/kikiutils/stylelint-config/commit/1c89d62))
+- Forbid devDependency imports in published files ([8a236af](https://github.com/kikiutils/stylelint-config/commit/8a236af))
+- Update vitest config ([b3dbdb3](https://github.com/kikiutils/stylelint-config/commit/b3dbdb3))
+- Remove eslint `--concurrency=auto` args ([ca971d9](https://github.com/kikiutils/stylelint-config/commit/ca971d9))
+- Update vscode settings ([aec3565](https://github.com/kikiutils/stylelint-config/commit/aec3565))
+- Update editorconfig ([0e1168c](https://github.com/kikiutils/stylelint-config/commit/0e1168c))
+- Update fam script ([205d65b](https://github.com/kikiutils/stylelint-config/commit/205d65b))
+- **scripts:** Unify the shell script header ([8d787db](https://github.com/kikiutils/stylelint-config/commit/8d787db))
+- **pnpm:** Disable workspace skills ([338b8c9](https://github.com/kikiutils/stylelint-config/commit/338b8c9))
+- Upgrade deps ([fe32b0a](https://github.com/kikiutils/stylelint-config/commit/fe32b0a))
+- Upgrade deps ([755f6ab](https://github.com/kikiutils/stylelint-config/commit/755f6ab))
+- **package:** Prefill author ([3cf91e7](https://github.com/kikiutils/stylelint-config/commit/3cf91e7))
+- Upgrade deps ([660a3a9](https://github.com/kikiutils/stylelint-config/commit/660a3a9))
+- **package:** Fill in description and keywords ([0e4c49b](https://github.com/kikiutils/stylelint-config/commit/0e4c49b))
+
+### ✅ Tests
+
+- Restore spies and unstub envs and globals between tests ([f9b38cc](https://github.com/kikiutils/stylelint-config/commit/f9b38cc))
+
+### 🎨 Styles
+
+- Drop a section-label comment ([08828c4](https://github.com/kikiutils/stylelint-config/commit/08828c4))
+
+### 🤖 CI
+
+- Rewrite test and coverage workflow ([c74a01e](https://github.com/kikiutils/stylelint-config/commit/c74a01e))
+
+#### ⚠️ Breaking Changes
+
+- ⚠️  Make configOverrideMode optional and append extends/plugins when merging ([48c8513](https://github.com/kikiutils/stylelint-config/commit/48c8513))
+
+### ❤️ Contributors
+
+- Kiki-kanri
+
 ## v0.7.0
 
 [compare changes](https://github.com/kikiutils/stylelint-config/compare/v0.6.1...v0.7.0)
