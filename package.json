@@ -2,14 +2,20 @@
   "name": "@kikiutils/stylelint-config",
   "type": "module",
   "version": "0.7.0",
-  "description": "",
+  "description": "Shareable Stylelint config for SCSS in HTML and Vue files, built on stylelint-config-standard-scss with stylelint-config-clean-order property ordering and ignored-property checks. ESM only.",
   "author": "kiki-kanri",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/kikiutils/stylelint-config.git"
   },
-  "keywords": [],
+  "keywords": [
+    "html",
+    "scss",
+    "stylelint",
+    "stylelint-config",
+    "vue"
+  ],
   "sideEffects": false,
   "exports": {
     ".": "./dist/index.js",
