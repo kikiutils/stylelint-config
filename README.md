@@ -18,33 +18,14 @@ pnpm add -D @kikiutils/stylelint-config stylelint
 
 ## Usage
 
-Use a preset in `stylelint.config.mjs`:
-
 ```js
+// stylelint.config.mjs
 import { vue } from '@kikiutils/stylelint-config';
 
 export default vue;
 ```
 
-Presets: `html` (adds `stylelint-config-html`) and `vue` (adds `stylelint-config-recommended-vue/scss`).
-
-Customize with `createConfig`:
-
-```js
-import { createConfig } from '@kikiutils/stylelint-config';
-
-export default createConfig('vue', {
-    // `'es-toolkit-merge'` (default) deep-merges `overrideConfig`, appending `extends` and `plugins` and replacing other arrays; `'assign'` replaces top-level keys.
-    configOverrideMode: 'es-toolkit-merge',
-    // Unknown utility at-rules (`@apply`, `@theme`, `@utility`, …) are ignored by default.
-    ignoreUtilityAtRules: true,
-    overrideConfig: {
-        rules: {
-            'selector-class-pattern': null,
-        },
-    },
-});
-```
+Use `createConfig` to customize a preset.
 
 ## License
 
