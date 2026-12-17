@@ -16,7 +16,7 @@ export interface Options {
 
     /**
      * Whether to ignore at-rules used by utility-first frameworks
-     * like Tailwind CSS, UnoCSS, etc. (e.g., `@screen`, `@utilities`)
+     * like Tailwind CSS, UnoCSS, etc. (e.g., `@apply`, `@screen`, `@utility`)
      *
      * @defaultValue true
      */
@@ -58,10 +58,19 @@ export function createConfig(environment: 'html' | 'vue', options?: Options): Co
             true,
             {
                 ignoreAtRules: [
+                    'apply',
+                    'config',
+                    'custom-variant',
+                    'layer',
+                    'plugin',
+                    'reference',
                     'responsive',
                     'screen',
+                    'source',
+                    'tailwind',
                     'theme',
-                    'utilities',
+                    'utility',
+                    'variant',
                     'variants',
                 ],
             },
