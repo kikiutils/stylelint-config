@@ -1,6 +1,6 @@
 import { fileURLToPath } from 'node:url';
 
-import { merge } from 'es-toolkit';
+import { mergeWith } from 'es-toolkit';
 import type { Config } from 'stylelint';
 import cleanOrder from 'stylelint-config-clean-order';
 
@@ -8,11 +8,11 @@ export interface Options {
     /**
      * Determines how the final config is merged.
      * - `'assign'`: Shallow merge using `Object.assign`.
-     * - `'lodash-merge'`: Deep merge using `lodash.merge`.
+     * - `'es-toolkit-merge'`: Deep merge using `es-toolkit's mergeWith`; `extends` and `plugins` are appended, other arrays are replaced.
      *
-     * @defaultValue 'lodash-merge'
+     * @defaultValue 'es-toolkit-merge'
      */
-    configOverrideMode: 'assign' | 'lodash-merge';
+    configOverrideMode?: 'assign' | 'es-toolkit-merge';
 
     /**
      * Whether to ignore at-rules used by utility-first frameworks
@@ -86,7 +86,20 @@ export function createConfig(environment: 'html' | 'vue', options?: Options): Co
     };
 
     if (options?.configOverrideMode === 'assign') return Object.assign(baseConfig, options.overrideConfig);
-    return merge(baseConfig, options?.overrideConfig || {});
+    return mergeWith(
+        baseConfig,
+        options?.overrideConfig ?? {},
+        (target: unknown, source: unknown, key) => {
+            if (key === 'extends' || key === 'plugins') {
+                return [
+                    target,
+                    source,
+                ].flat();
+            }
+
+            if (Array.isArray(source)) return source as unknown[];
+        },
+    );
 }
 
 export const html = createConfig('html');
