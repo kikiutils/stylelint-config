@@ -2,6 +2,7 @@ import { fileURLToPath } from 'node:url';
 
 import { merge } from 'es-toolkit';
 import type { Config } from 'stylelint';
+import cleanOrder from 'stylelint-config-clean-order';
 
 export interface Options {
     /**
@@ -39,6 +40,13 @@ export function createConfig(environment: 'html' | 'vue', options?: Options): Co
     extendConfigs.push(resolve('stylelint-config-clean-order'));
 
     const rules: Config['rules'] = {
+        // clean-order replaces standard-scss's spacing rule and drops its `@else` exemption, so `} @else {` warns and `--fix` produces errors from the `scss/at-else-*` rules.
+        'at-rule-empty-line-before': cleanOrder.rules['at-rule-empty-line-before'].map((value) => typeof value === 'string'
+            ? value
+            : {
+                ...value,
+                ignoreAtRules: ['else'],
+            }),
         'plugin/declaration-block-no-ignored-properties': true,
         'scss/declaration-property-value-no-unknown': true,
         'scss/dimension-no-non-numeric-values': true,
