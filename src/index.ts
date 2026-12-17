@@ -29,7 +29,6 @@ export interface Options {
     overrideConfig?: Config;
 }
 
-// Functions
 const resolve = (id: string): string => fileURLToPath(import.meta.resolve(id));
 
 export function createConfig(environment: 'html' | 'vue', options?: Options): Config {
